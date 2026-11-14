@@ -9,9 +9,9 @@
 *.zip
 /tmp/
 /output/
-.env
-.env.*
 *.aux
 *.log
 *.out
 *.synctex.gz
+config.bat
+node_modules
